@@ -1,13 +1,12 @@
-
+import Xdisplay from './Xdisplay'
 import './App.css'
-import Xd from './xd'
 
 
 function App() {
 
   return (
     <div>
-      <Xd/>
+      <Xdisplay />
     </div>
   )
 }

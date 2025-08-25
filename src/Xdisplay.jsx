@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function Xd() {
+export default function Xdisplay() {
 
     const [firstname, setfirstname] = useState("");
     const [lastname, setlastname] = useState("");
